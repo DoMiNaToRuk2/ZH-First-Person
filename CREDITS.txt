@@ -1,0 +1,40 @@
+﻿ZERO HOUR: FIRST PERSON - CREDITS
+
+An unofficial, free, fan-made modification by DoMiNaToR.
+It is not made, supported or endorsed by Electronic Arts. You need your own copy of Command & Conquer Generals: Zero Hour.
+
+
+THE GAME
+  Command & Conquer Generals and Zero Hour (c) Electronic Arts Inc. Command & Conquer, Generals and Zero Hour are
+  trademarks of Electronic Arts.
+  Built on the source code Electronic Arts released under the GNU General Public License v3, with additional terms:
+  https://github.com/electronicarts/CnC_Generals_Zero_Hour
+
+ENGINE WORK BY THE COMMUNITY
+  TheSuperHackers and contributors - the community engine this build comes from, its fixes and performance work:
+  https://github.com/TheSuperHackers/GeneralsGameCode
+  Generals Online Development Team - the 60 Hz game speed and the automatic graphics lowering were ported from their
+  GPL v3 source: https://github.com/GeneralsOnlineDevelopmentTeam/GameClient
+
+THE CONTROL BAR (used with permission)
+  Control Bar Pro by xezon
+  Control Bar HD by its creators
+
+GRAPHICS
+  DXVK by Philip Rebohle and contributors (zlib licence): https://github.com/doitsujin/dxvk
+
+MAPS
+  The Baghdad and Citadel missions and Operation Pale Horse are built on the community map "Battle For Baghdad_ZH", by its
+  original author. The other maps are built on maps from the original game.
+
+SOUND AND VIDEO PLAYBACK
+  Miles Sound System and Bink Video are products of RAD Game Tools (Epic Games). They are not part of this download:
+  the setup copies them from your own Zero Hour, with the original game's archives, cursors and movies.
+
+
+3D MODEL
+  The Burning Godzilla (the Baghdad mission and Tower Defense) is "Godzilla 2021 Rig" by NO DONT EAT ME CASEOH, listed on
+  Sketchfab under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/):
+      https://sketchfab.com/3d-models/godzilla-2021-rig-0889550eb8b94ba09aeb7f2070cb885b
+  It was changed for this game: fewer polygons, new textures, size and animations. The author does not endorse it.
+  Godzilla is a character and trademark of Toho Co., Ltd.; this fan project has no connection with Toho.
